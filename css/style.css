@@ -90,7 +90,44 @@ section h2 {
   color: var(--muted);
 }
 
+/* --- 公式Discord --- */
+.discord-section {
+  text-align: center;
+}
+
+.discord-section p {
+  color: var(--muted);
+  margin-bottom: 20px;
+}
+
+.discord-btn {
+  display: inline-block;
+  padding: 12px 28px;
+  background: #5865f2;
+  color: #fff;
+  font-weight: 700;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.discord-btn:hover {
+  background: #4752c4;
+  transform: translateY(-2px);
+}
+
 /* --- イベント一覧 --- */
+.event-empty {
+  padding: 24px;
+  background: var(--bg);
+  border: 1.5px dashed var(--border);
+  border-radius: 8px;
+  text-align: center;
+  color: var(--muted);
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
 .event-list {
   list-style: none;
   display: flex;
@@ -157,6 +194,20 @@ footer {
   background: var(--navy);
   color: rgba(255, 255, 255, 0.7);
   font-size: 0.85rem;
+}
+
+.footer-links {
+  margin-bottom: 8px;
+}
+
+.footer-links a {
+  color: #fff;
+  text-decoration: underline;
+  transition: opacity 0.2s ease;
+}
+
+.footer-links a:hover {
+  opacity: 0.8;
 }
 
 /* --- レスポンシブ --- */
