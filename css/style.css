@@ -141,6 +141,15 @@ section h2 {
   color: var(--pink);
 }
 
+/* --- 過去のイベント --- */
+.past-events .event-card {
+  border-left-color: var(--muted);
+}
+
+.past-events .event-meta {
+  color: var(--muted);
+}
+
 /* --- フッター --- */
 footer {
   text-align: center;
